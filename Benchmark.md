@@ -9,7 +9,7 @@ timeit.timeit("cookie = Cookie('key', 'value', domain='example.com', path='/foo'
 ```
 
 ```
-from cookies import Cookies
+from cookies import Cookies, Cookie
 cookies = Cookies()
 timeit.timeit("""cookies.parse_request('simple=value')""", number=1000000, globals=globals())
 timeit.timeit("""cookies.parse_request('simple="with%20encoded"')""", number=1000000, globals=globals())
